@@ -123,6 +123,46 @@ function stringifySource(source: DrillSource): string
 
 The source as JSON text with keys in a fixed order and one-space indentation, as stored in a file or copied from the editor. The same drawing is always the same text. It does not validate; pass a normalized source.
 
+#### `sourceToLinkParam(source)`
+
+```ts
+function sourceToLinkParam(source: DrillSource): string
+```
+
+A diagram as a link parameter: `source=` and the JSON source in base64url (the `stringifySource` key order, without the line breaks). Put it after the `#` of a page address. The part after the `#` stays in the browser and is not sent to the server. The same source always gives the same text.
+
+```js
+import { sourceToLinkParam, sampleDrill } from 'drillplot';
+
+const link = 'https://maikuru.github.io/drillplot/#' + sourceToLinkParam(sampleDrill());
+```
+
+#### `parseLinkParam(fragment)`
+
+```ts
+function parseLinkParam(fragment: string): ParseResult | null
+```
+
+Reads a diagram from a fragment or a query string. No DOM needed.
+
+- **`fragment`**: for example `location.hash`. A leading `#` or `?` is ignored, and other parameters beside `source` are ignored.
+- **Returns** `null` when there is no `source` parameter, or a `ParseResult`. The value is base64url of the JSON source or of an exported SVG, and goes through `parseText`. A value that is not base64url or not UTF-8 fails with `not_json`.
+
+```js
+import { parseLinkParam } from 'drillplot';
+
+const result = parseLinkParam(location.hash);
+if (result?.ok) editor.source = result.source;
+```
+
+#### `LINK_PARAM`
+
+```ts
+const LINK_PARAM = 'source'
+```
+
+The name of the link parameter.
+
 #### `embedSource(source)`
 
 ```ts

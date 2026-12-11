@@ -59,8 +59,8 @@
   <div class="grid" id="examples"></div>
 
   <h2>Events</h2>
-  <p class="lede">The editor fires <code>change</code> on every edit and <code>save</code> from its Save button (or Ctrl or Cmd + S).</p>
-  <div class="row"><button id="theme" type="button">Switch the editor's theme</button><button id="grey" type="button">Show the current drawing in greyscale</button></div>
+  <p class="lede">The editor fires <code>change</code> on every edit and <code>save</code> from its Save button (or Ctrl or Cmd + S). A link that ends in <code>#source=</code> and a diagram opens that diagram here.</p>
+  <div class="row"><button id="link" type="button">Copy a link to the current drawing</button><button id="theme" type="button">Switch the editor's theme</button><button id="grey" type="button">Show the current drawing in greyscale</button></div>
   <pre id="log" aria-live="polite">Nothing yet.</pre>
   <div class="grid" style="margin-top:1rem"><figure id="current"></figure></div>
 </main>
@@ -73,7 +73,7 @@
 </footer>
 
 <script type="module">
-  import { renderSvg, sampleDrill } from './dist/index.js';
+  import { parseLinkParam, renderSvg, sampleDrill, sourceToLinkParam } from './dist/index.js';
   import './dist/editor.js';
 
   // Generic examples of the 0.2 additions (the same ones the tests draw).
@@ -197,8 +197,34 @@
     box.append(fig);
   }
 
-  editor.source = sampleDrill();
-  drawCurrent(editor.source);
+  // A link opens a diagram: #source= and the JSON source in base64url. The part of an address
+  // after the # stays in the browser, so a diagram in a link is not sent to the server.
+  const openFromLink = () => {
+    const result = parseLinkParam(location.hash);
+    if (result === null) return false;
+    if (!result.ok) {
+      note('The diagram in this link did not open: ' + result.errors.map((x) => x.key).join(', '));
+      return false;
+    }
+    editor.source = result.source;
+    drawCurrent(editor.source);
+    note(`opened "${result.source.title}" from the link`);
+    return true;
+  };
+  if (!openFromLink()) {
+    editor.source = sampleDrill();
+    drawCurrent(editor.source);
+  }
+  window.addEventListener('hashchange', openFromLink);
+  document.getElementById('link').addEventListener('click', async (e) => {
+    const url = location.origin + location.pathname + '#' + sourceToLinkParam(editor.source);
+    try {
+      await navigator.clipboard.writeText(url);
+      note(`copied a link to "${editor.source.title}", ${url.length} characters`);
+    } catch {
+      note('The browser did not allow the copy. The link: ' + url);
+    }
+  });
   editor.addEventListener('change', (e) => { drawCurrent(e.detail.source); note(`change: ${e.detail.source.items.length} items`); });
   editor.addEventListener('save', (e) => note(`save: "${e.detail.source.title}", ${e.detail.svg.length} characters of SVG`));
   editor.addEventListener('source-error', (e) => note('source-error: ' + e.detail.errors.map((x) => x.key).join(', ')));

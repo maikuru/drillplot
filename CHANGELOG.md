@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+### Added
+
+- **A diagram in a link.** `sourceToLinkParam(source)` writes a diagram as `source=` and its JSON source in base64url, and `parseLinkParam(fragment)` reads it back from a fragment or a query string. `LINK_PARAM` is the parameter's name. The format is unchanged.
+- The demo opens the diagram in a link that ends in `#source=...`, and has a button that copies a link to the current drawing.
+- `npm run demo` builds the demo and serves it on this machine at `http://localhost:4173/`.
+
 ## [0.3.0] - 2026-11-06
 
 Every format addition below is optional and still format version 1. A document written for 0.1 or 0.2 validates, saves and renders byte for byte as before (`test/compat.test.ts` and the 0.2 fixture snapshots are unchanged); the one exception is the clipping fix, which changes kitchen and half views that have a legend or a printed caption.
