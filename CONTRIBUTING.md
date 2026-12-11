@@ -24,6 +24,7 @@ Use `npm ci`, which installs exactly what `package-lock.json` pins. The reposito
 | `npm test` | Runs the tests once (`vitest run`). `npm run test:watch` watches. |
 | `npm run build` | Bundles `dist/index.js` and `dist/editor.js` with tsup, writes the declarations to `dist/types` with `tsc`, then writes the two type entry points. |
 | `npm run build:demo` | Builds, then copies `dist/` and `schema/` into `demo/` for a local look. Serve `demo/` with any static file server and open `index.html`. |
+| `npm run demo` | Does `build:demo`, then serves `demo/` on this machine at `http://localhost:4173/` (set `PORT` for another port). A link that ends in `#source=...` opens its diagram there. |
 | `npm run docs:check` | Checks every relative link and anchor in the Markdown files, that the JSON examples in [docs/format.md](docs/format.md) are what the text says, and that every export is in [docs/api.md](docs/api.md). Run it after `npm run build`. |
 
 `npm run typecheck`, `npm test` and `npm run build` are what CI runs, in that order, and what `prepublishOnly` runs before a publish. Run all three before you open a pull request.
