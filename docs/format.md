@@ -433,8 +433,8 @@ A full example, the one the package ships as `sampleDrill()`:
 {
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "full",
  "side": "bottom",
  "orient": "portrait",
