@@ -30,7 +30,7 @@ describe('renderSvg properties', () => {
   it('has a viewBox, title, desc and no ids or classes that could clash', () => {
     const svg = renderSvg(sampleDrill());
     expect(svg).toContain('viewBox="-2.5 -2.5 25 49"');
-    expect(svg).toContain('<title>Third-shot drop and walk in</title>');
+    expect(svg).toContain('<title>Third-shot drop and move up</title>');
     expect(svg).toContain('<desc>');
     expect(svg).not.toMatch(/\sid=/);
     expect(svg).not.toMatch(/\sclass=/);

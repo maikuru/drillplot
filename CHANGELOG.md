@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-24
+
+### Changed
+
+- The sample diagram's words: the title is "Third-shot drop and move up", and the caption says that A and B "move up together". `sampleDrill()`, the demo and the docs show them. The format and the drawing are unchanged.
+
 ## [0.4.0] - 2026-12-11
 
 ### Added
@@ -119,7 +125,8 @@ Every format addition below is optional and still format version 1. A document w
 - Every action can be done without a pointer: exact coordinate fields for the selected piece, and Enter adds an arrow when an arrow tool is chosen.
 - Unknown team keys and out-of-range values are refused with a message instead of being silently replaced.
 
-[Unreleased]: https://github.com/maikuru/drillplot/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/maikuru/drillplot/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/maikuru/drillplot/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/maikuru/drillplot/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/maikuru/drillplot/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/maikuru/drillplot/compare/v0.1.1...v0.2.0

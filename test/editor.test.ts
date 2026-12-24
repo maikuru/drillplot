@@ -26,7 +26,7 @@ describe('<drillplot-editor>', () => {
   it('loads from the source attribute and from an exported SVG', () => {
     const el = make();
     el.setAttribute('source', JSON.stringify(sampleDrill()));
-    expect(el.source.title).toBe('Third-shot drop and walk in');
+    expect(el.source.title).toBe('Third-shot drop and move up');
     const other: DrillSource = { ...sampleDrill(), title: 'From svg', items: [] };
     el.source = renderSvg(other);
     expect(el.source.title).toBe('From svg');
@@ -42,7 +42,7 @@ describe('<drillplot-editor>', () => {
     el.source = '{"format":"nope"}';
     expect(changes).toBe(0);
     expect(errors).toContain('wrong_format');
-    expect(el.source.title).toBe('Third-shot drop and walk in');
+    expect(el.source.title).toBe('Third-shot drop and move up');
   });
 
   it('fires change with the source when the user edits, and save with source and svg', () => {
@@ -114,8 +114,8 @@ describe('<drillplot-editor>', () => {
     q(el, 'open-go').click();
     expect(q<HTMLInputElement>(el, 'title').value).toBe('Opened');
     q(el, 'undo').click();
-    expect(el.source.title).toBe('Third-shot drop and walk in');
-    expect(q<HTMLInputElement>(el, 'title').value).toBe('Third-shot drop and walk in');
+    expect(el.source.title).toBe('Third-shot drop and move up');
+    expect(q<HTMLInputElement>(el, 'title').value).toBe('Third-shot drop and move up');
     expect(q<HTMLTextAreaElement>(el, 'caption').value).toBe(sampleDrill().caption);
   });
 
