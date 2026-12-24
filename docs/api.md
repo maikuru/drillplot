@@ -391,7 +391,7 @@ The items back to front: zones, lines, cones, machines, players, movement arrows
 function sampleDrill(): DrillSource
 ```
 
-A small worked example, "Third-shot drop and walk in": ten items, valid. A fresh object on every call; the full text is in [format.md](format.md#examples).
+A small worked example, "Third-shot drop and move up": ten items, valid. A fresh object on every call; the full text is in [format.md](format.md#examples).
 
 ### Types
 

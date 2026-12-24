@@ -1,24 +1,21 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import Ajv2020 from 'ajv/dist/2020.js';
 import { describe, expect, it } from 'vitest';
-import { parseSource, renderSvg, sampleDrill, stringifySource, type DrillSource } from '../src/index.js';
+import { parseSource, renderSvg, stringifySource, type DrillSource } from '../src/index.js';
 
 /*
  * Format 1 documents written for 0.1 must keep validating and render byte for byte as 0.1.1 drew
  * them. The SVGs in fixtures/v1-svg were written by drillplot 0.1.1 (commit 5c087ac) and are
- * never regenerated: if one of these tests fails, the change broke compatibility.
+ * never regenerated: if one of these tests fails, the change broke compatibility. The two samples in
+ * fixtures/v1 are the sources those SVGs carry, so the words of `sampleDrill()` can change.
  */
 const dir = new URL('./fixtures/', import.meta.url);
 const schema = JSON.parse(readFileSync(new URL('../schema/drill-diagram.v1.schema.json', import.meta.url), 'utf8')) as object;
 const validate = new Ajv2020({ allErrors: true, strict: true }).compile(schema);
 
-const docs: Array<[string, unknown]> = [
-  ['sample', sampleDrill()],
-  ['sample-landscape', { ...sampleDrill(), orient: 'landscape' }],
-  ...readdirSync(new URL('v1/', dir))
-    .filter((f) => f.endsWith('.json'))
-    .map((f): [string, unknown] => [f.replace(/\.json$/, ''), JSON.parse(readFileSync(new URL(`v1/${f}`, dir), 'utf8'))]),
-];
+const docs: Array<[string, unknown]> = readdirSync(new URL('v1/', dir))
+  .filter((f) => f.endsWith('.json'))
+  .map((f): [string, unknown] => [f.replace(/\.json$/, ''), JSON.parse(readFileSync(new URL(`v1/${f}`, dir), 'utf8'))]);
 const golden = (name: string, grey: boolean): string => readFileSync(new URL(`v1-svg/${name}${grey ? '.grey' : ''}.svg`, dir), 'utf8');
 
 describe('format 1 documents from 0.1 are unchanged', () => {

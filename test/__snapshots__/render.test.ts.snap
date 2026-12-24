@@ -1,14 +1,14 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renderSvg snapshots > half court, top, and kitchen views 1`] = `
-"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 25 27" width="400" height="432" role="img" aria-label="Third-shot drop and walk in" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
-<title>Third-shot drop and walk in</title>
-<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.</desc>
+"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 25 27" width="400" height="432" role="img" aria-label="Third-shot drop and move up" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
+<title>Third-shot drop and move up</title>
+<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.</desc>
 <metadata>{
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "half",
  "side": "top",
  "orient": "portrait",
@@ -104,14 +104,14 @@ exports[`renderSvg snapshots > half court, top, and kitchen views 1`] = `
 `;
 
 exports[`renderSvg snapshots > half court, top, and kitchen views 2`] = `
-"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 13 25 18" width="400" height="288" role="img" aria-label="Third-shot drop and walk in" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
-<title>Third-shot drop and walk in</title>
-<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.</desc>
+"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 13 25 18" width="400" height="288" role="img" aria-label="Third-shot drop and move up" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
+<title>Third-shot drop and move up</title>
+<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.</desc>
 <metadata>{
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "kitchen",
  "side": "bottom",
  "orient": "portrait",
@@ -207,14 +207,14 @@ exports[`renderSvg snapshots > half court, top, and kitchen views 2`] = `
 `;
 
 exports[`renderSvg snapshots > sample, greyscale 1`] = `
-"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 25 49" width="400" height="784" role="img" aria-label="Third-shot drop and walk in" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
-<title>Third-shot drop and walk in</title>
-<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.</desc>
+"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 25 49" width="400" height="784" role="img" aria-label="Third-shot drop and move up" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
+<title>Third-shot drop and move up</title>
+<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.</desc>
 <metadata>{
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "full",
  "side": "bottom",
  "orient": "portrait",
@@ -310,14 +310,14 @@ exports[`renderSvg snapshots > sample, greyscale 1`] = `
 `;
 
 exports[`renderSvg snapshots > sample, landscape 1`] = `
-"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -22.5 49 25" width="784" height="400" role="img" aria-label="Third-shot drop and walk in" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
-<title>Third-shot drop and walk in</title>
-<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.</desc>
+"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -22.5 49 25" width="784" height="400" role="img" aria-label="Third-shot drop and move up" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
+<title>Third-shot drop and move up</title>
+<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.</desc>
 <metadata>{
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "full",
  "side": "bottom",
  "orient": "landscape",
@@ -413,14 +413,14 @@ exports[`renderSvg snapshots > sample, landscape 1`] = `
 `;
 
 exports[`renderSvg snapshots > sample, landscape greyscale 1`] = `
-"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -22.5 49 25" width="784" height="400" role="img" aria-label="Third-shot drop and walk in" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
-<title>Third-shot drop and walk in</title>
-<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.</desc>
+"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -22.5 49 25" width="784" height="400" role="img" aria-label="Third-shot drop and move up" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
+<title>Third-shot drop and move up</title>
+<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.</desc>
 <metadata>{
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "full",
  "side": "bottom",
  "orient": "landscape",
@@ -516,14 +516,14 @@ exports[`renderSvg snapshots > sample, landscape greyscale 1`] = `
 `;
 
 exports[`renderSvg snapshots > sample, portrait 1`] = `
-"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 25 49" width="400" height="784" role="img" aria-label="Third-shot drop and walk in" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
-<title>Third-shot drop and walk in</title>
-<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.</desc>
+"<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 25 49" width="400" height="784" role="img" aria-label="Third-shot drop and move up" font-family="Arial, Helvetica, 'Helvetica Neue', sans-serif">
+<title>Third-shot drop and move up</title>
+<desc>D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.</desc>
 <metadata>{
  "format": "drill-diagram",
  "version": 1,
- "title": "Third-shot drop and walk in",
- "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.",
+ "title": "Third-shot drop and move up",
+ "caption": "D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.",
  "view": "full",
  "side": "bottom",
  "orient": "portrait",

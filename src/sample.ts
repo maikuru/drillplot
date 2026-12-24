@@ -1,13 +1,13 @@
 import type { DrillSource } from './format/types.js';
 
-/** A small worked example: a third-shot drop and walk in. Used by the tests and the demo. */
+/** A small worked example: a third-shot drop and move up. Used by the tests and the demo. */
 export function sampleDrill(): DrillSource {
   return {
     format: 'drill-diagram',
     version: 1,
-    title: 'Third-shot drop and walk in',
+    title: 'Third-shot drop and move up',
     caption:
-      'D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B walk up together to the transition zone and the kitchen line.',
+      'D feeds from the kitchen line. A hits a curved drop into the opposing kitchen, then A and B move up together to the transition zone and the kitchen line.',
     view: 'full',
     side: 'bottom',
     orient: 'portrait',
